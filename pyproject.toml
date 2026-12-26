@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence-lint"
+version = "0.1.0"
+description = "Offline structural validation of evidence and citations in RAG responses."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Shivam Kumar"}]
+dependencies = []
+[project.scripts]
+evidence-lint = "evidence_lint:main"
+
+[tool.setuptools]
+py-modules = ["evidence_lint"]

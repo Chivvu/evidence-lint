@@ -1,0 +1,4 @@
+{
+  "sources": [{"id": "sample-1", "text": "This fictional dataset contains 12 observations."}],
+  "claims": [{"text": "The sample has 12 observations.", "citations": [{"source_id": "sample-1", "quote": "contains 12 observations"}]}]
+}
